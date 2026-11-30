@@ -15,6 +15,7 @@ public class PlayerHealthSolo : MonoBehaviour
     public float segundosPerdidosAlMorir = 8f; // GDD: morir quita 8 segundos del tiempo
     public JumpscareBloom jumpscare; // Susto del Bloom al alcanzar al jugador (opcional, si queda vacio se busca en la escena)
     TimerScript timerScript; // Referencia al temporizador para restar tiempo al morir
+    public float vibracionImpacto = 0.2f; // Segundos de vibracion al recibir un golpe
 
     void Start()
     {
@@ -69,6 +70,10 @@ public class PlayerHealthSolo : MonoBehaviour
 
         currentHealth -= damage;
         noDamageTimer = 0f;
+
+        // Vibracion en ambos controles al recibir un golpe (mismos valores que PlayerHealth del multijugador)
+        VibracionVR.Pulso(OVRInput.Controller.LTouch, vibracionImpacto, 0.8f);
+        VibracionVR.Pulso(OVRInput.Controller.RTouch, vibracionImpacto, 0.8f);
         regeneracionAcumulada = 0f;
 
         if (currentHealth <= 0)
@@ -83,7 +88,8 @@ public class PlayerHealthSolo : MonoBehaviour
         GunSingle gun = FindAnyObjectByType<GunSingle>();
         gun.gunLight.intensity = 40f;
         gun.gunLight.range = 15f;
-        gun.ammoCapacity = 20;
+        gun.ammoCapacity = gun.ammoMaxima;
+        gun.ActualizarHud(); // la bateria vuelve al 100%: se refleja en la barra y el texto
         isDead = true;
         scoreSingle.downScore();
         if (timerScript != null)

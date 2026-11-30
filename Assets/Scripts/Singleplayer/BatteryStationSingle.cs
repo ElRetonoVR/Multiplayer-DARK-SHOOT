@@ -118,7 +118,7 @@ public class BatteryStationSingle : MonoBehaviour
         if (gun != null)
         {
             gun.batteries += 1;
-            if (gun.ammoText != null) gun.ammoText.text = "Ammo: " + gun.ammoCapacity + "/" + gun.batteries;
+            gun.ActualizarHud();
         }
         if (sonidoRecoger != null) sonidoRecoger.Play();
         OVRInput.SetControllerVibration(0.5f, 0.4f, OVRInput.Controller.LTouch);

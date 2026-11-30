@@ -140,6 +140,8 @@ public class Gun : MonoBehaviourPun
 
         PlayerHealth objetivo = null;
         BloomNet bloom = null;
+        bool hayImpacto = false;
+        Vector3 normalImpacto = Vector3.up;
         for (int i = 0; i < golpes.Length; i++)
         {
             Collider c = golpes[i].collider;
@@ -149,6 +151,8 @@ public class Gun : MonoBehaviourPun
             if (ph != null && ph == propio) continue; // collider propio: atravesar
 
             fin = golpes[i].point;
+            hayImpacto = true;
+            normalImpacto = golpes[i].normal;
             objetivo = ph; // null si se golpeo el mapa
             if (ph == null) bloom = c.GetComponentInParent<BloomNet>(); // Cooperativo: un Bloom
             break;
@@ -173,7 +177,7 @@ public class Gun : MonoBehaviourPun
         VibracionVR.Pulso(OVRInput.Controller.RTouch, vibracionDisparo);
 
         // Linea, sonido y luz para todos (incluido el tirador)
-        photonView.RPC("RPC_Shoot", RpcTarget.All, origen, fin, BateriaPct);
+        photonView.RPC("RPC_Shoot", RpcTarget.All, origen, fin, BateriaPct, hayImpacto, normalImpacto);
     }
 
     // Reglas de dano entre jugadores segun el modo de la sala
@@ -186,7 +190,7 @@ public class Gun : MonoBehaviourPun
     }
 
     [PunRPC]
-    void RPC_Shoot(Vector3 desde, Vector3 hasta, int bateriaPct)
+    void RPC_Shoot(Vector3 desde, Vector3 hasta, int bateriaPct, bool hayImpacto, Vector3 normal)
     {
         if (linePrefab != null)
         {
@@ -195,6 +199,10 @@ public class Gun : MonoBehaviourPun
             line.SetPosition(1, hasta);
             Destroy(line.gameObject, lineDuration);
         }
+
+        // Particulas (todos los clientes, en el mismo sitio que la linea): destello en la boca y chispas en el impacto
+        EfectosLaser.Destello(desde, hasta - desde);
+        if (hayImpacto) EfectosLaser.Impacto(hasta, normal);
 
         if (sonidoDisparo != null && sonidoDisparo.clip != null)
         {

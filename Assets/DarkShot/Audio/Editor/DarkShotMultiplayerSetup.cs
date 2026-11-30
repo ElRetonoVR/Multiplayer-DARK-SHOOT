@@ -1319,9 +1319,11 @@ public static class DarkShotMultiplayerSetup
         hud.textoKills = kills;
         hud.textoInvencible = invencible;
         hud.textoMarcador = marcador;
+        // Barra de bateria con texto (sustituye al texto "Bateria"; la misma que crea el menu 18)
+        hud.barraBateria = DarkShotEfectos.CrearBarraHud(rt, fuente);
         EditorUtility.SetDirty(hud);
 
-        hecho.Add("HUD de partida: canvas 'MatchHUD' (world-space, 0.5 m delante) bajo CenterEyeAnchor con 5 textos TMP");
+        hecho.Add("HUD de partida: canvas 'MatchHUD' (world-space, 0.5 m delante) bajo CenterEyeAnchor con 5 textos TMP y la barra de bateria");
     }
 
     static TMP_Text CrearTexto(RectTransform padre, string nombre, TMP_FontAsset fuente, float tamano, TextAlignmentOptions alineacion,
@@ -1721,6 +1723,9 @@ public static class DarkShotMultiplayerSetup
 
             if (raiz.GetComponent<BloomNet>() == null) raiz.AddComponent<BloomNet>();
             raiz.tag = "Enemy";
+
+            // Pasos 3D (PasosBloom con los clips Bloom_Step_N; los genera/asigna tambien el menu 18)
+            DarkShotEfectos.AsegurarPasos(raiz, avisos);
 
             // Respiracion 3D en bucle (Assets/DarkShot/Audio/Bloom_Breath.*), se oye a pocos metros en la oscuridad
             AudioClip clipRespiracion = BuscarClipRespiracion();

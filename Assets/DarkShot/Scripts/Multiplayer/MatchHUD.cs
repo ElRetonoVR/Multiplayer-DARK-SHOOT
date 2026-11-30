@@ -14,7 +14,8 @@ public class MatchHUD : MonoBehaviour
 {
     [Header("Textos (los asigna el menu 6)")]
     public TMP_Text textoEstado;      // "Esperando jugadores 1/2", "Empieza en 7", "2:41"
-    public TMP_Text textoBateria;     // "BATERIA 85%  RESERVA 1/3"
+    public TMP_Text textoBateria;     // "BATERIA 85%  RESERVA 1/3" (solo se usa si no hay barraBateria)
+    public BarraBateria barraBateria; // barra de bateria con texto (la crean los menus 6 y 18); si existe sustituye a textoBateria
     public TMP_Text textoKills;       // "KILLS 3   MUERTES 1"
     public TMP_Text textoInvencible;  // "INVENCIBLE 3"
     public TMP_Text textoMarcador;    // tabla final y, antes de empezar, la lista de espera
@@ -39,7 +40,18 @@ public class MatchHUD : MonoBehaviour
         Poner(textoEstado, TextoEstado(mm));
 
         // ---- Bateria y reserva
-        if (gun != null)
+        if (barraBateria != null)
+        {
+            Poner(textoBateria, ""); // el texto antiguo queda vacio: ahora lo muestra la barra
+            bool hayArma = gun != null;
+            if (barraBateria.gameObject.activeSelf != hayArma) barraBateria.gameObject.SetActive(hayArma);
+            if (hayArma)
+            {
+                barraBateria.reservaMaxima = gun.maxReserva;
+                barraBateria.Actualizar(gun.BateriaPct, gun.Reserva);
+            }
+        }
+        else if (gun != null)
         {
             string color = gun.BateriaPct <= bateriaBaja ? "#F80000" : "#FFFFFF";
             Poner(textoBateria, "BATERIA <color=" + color + ">" + gun.BateriaPct + "%</color>   RESERVA " + gun.Reserva + "/" + gun.maxReserva);
