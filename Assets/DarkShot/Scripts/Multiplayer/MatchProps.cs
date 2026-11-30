@@ -51,6 +51,7 @@ public static class MatchProps
 
     public const int PuntosPorImpacto = 10;
     public const int PuntosPorKill = 100;
+    public const int PenalizacionMuerteCoop = 30; // puntos que se restan al morir en Cooperativo (como en el single)
 
     // Lee un entero de las propiedades del jugador (0 si no existe)
     public static int GetInt(Player jugador, string clave)

@@ -1,0 +1,79 @@
+Referencia: Assets/Scenes/ArenaCoop.unity ([BuildingBlock] Camera Rig), 52 componentes de locomocion
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup|LocomotionEventsConnection#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/TeleportControllerInteractor|TeleportInteractor#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/TeleportControllerInteractor|TeleportArcGravity#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/TeleportControllerInteractor/ArcVisuals/ProceduralArc|TeleportProceduralArcVisual#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerTurnerInteractor|LocomotionAxisTurnerInteractor#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerTurnerInteractor|TurnerEventBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerStepInteractor|StepLocomotionBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerSlideInteractor|SlideLocomotionBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions|LocomotionActionsBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/ScrollLocomotionGate|LocomotionActiveState#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup|LocomotionEventsConnection#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/LocomotionGate/EnterActiveState|VirtualActiveState#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/LocomotionGate/CorrectAngle|WristAngleActiveState#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TeleportMicrogestureInteractor|TeleportInteractor#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TeleportMicrogestureInteractor|TeleportArcGravity#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TeleportMicrogestureInteractor/ArcVisual/ProceduralArc|TeleportProceduralArcVisual#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TurnerMicrogesture|TurnLocomotionBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TurnerMicrogesture/TurnVisuals|AnimatedSnapTurnVisuals#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TurnerMicrogesture/TurnVisuals|TurnArrowVisuals#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/StepMicrogesture|StepLocomotionBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/LocomotionActionsMicrogesture|LocomotionActionsBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/LocomotionOutput|LocomotionEventsConnection#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup|LocomotionEventsConnection#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/TeleportControllerInteractor|TeleportInteractor#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/TeleportControllerInteractor|TeleportArcGravity#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/TeleportControllerInteractor/ArcVisuals/ProceduralArc|TeleportProceduralArcVisual#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerTurnerInteractor|LocomotionAxisTurnerInteractor#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerTurnerInteractor|TurnerEventBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerStepInteractor|StepLocomotionBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerSlideInteractor|SlideLocomotionBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions|LocomotionActionsBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/ScrollLocomotionGate|LocomotionActiveState#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup|LocomotionEventsConnection#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/LocomotionGate/EnterActiveState|VirtualActiveState#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/LocomotionGate/CorrectAngle|WristAngleActiveState#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TeleportMicrogestureInteractor|TeleportInteractor#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TeleportMicrogestureInteractor|TeleportArcGravity#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TeleportMicrogestureInteractor/ArcVisual/ProceduralArc|TeleportProceduralArcVisual#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TurnerMicrogesture|TurnLocomotionBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TurnerMicrogesture/TurnVisuals|AnimatedSnapTurnVisuals#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/TurnerMicrogesture/TurnVisuals|TurnArrowVisuals#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/StepMicrogesture|StepLocomotionBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Hand and No Controller/MicroGesturesLocomotionHandInteractorGroup/Interactors/LocomotionActionsMicrogesture|LocomotionActionsBroadcaster#0
+   [BuildingBlock] OVRInteractionComprehensive/RightInteractions/LocomotionOutput|LocomotionEventsConnection#0
+   [BuildingBlock] OVRInteractionComprehensive/Locomotor|LocomotionEventsConnection#0
+   [BuildingBlock] OVRInteractionComprehensive/Locomotor/PlayerController|CharacterController#0
+   [BuildingBlock] OVRInteractionComprehensive/Locomotor/PlayerController|FirstPersonLocomotor#0
+   [BuildingBlock] OVRInteractionComprehensive/Locomotor/BodyTeleportInteractor|TeleportInteractor#0
+   [BuildingBlock] OVRInteractionComprehensive/Locomotor/BodyTeleportInteractor|LocomotionEventSelector#0
+   [BuildingBlock] OVRInteractionComprehensive/Locomotor/BodyTeleportInteractor|LocomotionEventsConnection#0
+   [BuildingBlock] OVRInteractionComprehensive/Locomotor/SmoothMovementTunneling|LocomotionTunneling#0
+   [BuildingBlock] OVRInteractionComprehensive/Locomotor/WallPenetrationTunneling|WallPenetrationTunneling#0
+
+== Assets/Scenes/Arena.unity
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRLeftHandVisual/OculusHand_L: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRRightHandVisual/OculusHand_R: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRLeftControllerVisual/OVRControllerPrefab: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRRightControllerVisual/OVRControllerPrefab: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto solo en esta escena: [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions/Jump
+   objeto solo en esta escena: [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions/Crouch
+   objeto solo en esta escena: [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions/Jump
+   objeto solo en esta escena: [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions/Crouch
+
+== Assets/Scenes/SampleScene.unity
+
+== Assets/Scenes/Lobby.unity
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRLeftHandVisual: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRLeftHandVisual/OculusHand_L: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRRightHandVisual: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRRightHandVisual/OculusHand_R: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRLeftControllerVisual: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRLeftControllerVisual/OVRControllerPrefab: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRRightControllerVisual: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto [BuildingBlock] OVRInteractionComprehensive/OVRRightControllerVisual/OVRControllerPrefab: prendido (referencia apagado)  (no es de locomocion, se deja)
+   objeto solo en esta escena: [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions/Jump
+   objeto solo en esta escena: [BuildingBlock] OVRInteractionComprehensive/LeftInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions/Crouch
+   objeto solo en esta escena: [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions/Jump
+   objeto solo en esta escena: [BuildingBlock] OVRInteractionComprehensive/RightInteractions/Interactors/Controller/LocomotionControllerInteractorGroup/ControllerLocomotionSlideActions/Crouch

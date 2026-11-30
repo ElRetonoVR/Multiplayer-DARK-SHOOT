@@ -147,6 +147,13 @@ public class PlayerHealth : MonoBehaviourPunCallbacks
         deaths = MatchProps.GetInt(PhotonNetwork.LocalPlayer, MatchProps.Muertes) + 1;
         MatchProps.SetLocalInt(MatchProps.Muertes, deaths);
 
+        // Cooperativo: penalizacion por muerte (-30 puntos, igual que en el single; el puntaje no baja de 0)
+        if (MatchProps.ModoActual == ModoPartida.Cooperativo)
+        {
+            int actual = MatchProps.GetInt(PhotonNetwork.LocalPlayer, MatchProps.Score);
+            MatchProps.SetLocalInt(MatchProps.Score, Mathf.Max(0, actual - MatchProps.PenalizacionMuerteCoop));
+        }
+
         if (clipMuerte != null) AudioSource.PlayClipAtPoint(clipMuerte, PosicionCabeza);
 
         // Avisar al atacante para que sume SU kill (cada jugador escribe solo sus propiedades).

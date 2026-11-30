@@ -8252,7 +8252,7 @@ MonoBehaviour:
   range: 100
   damage: 10
   ammoCapacity: 20
-  batteries: 5
+  batteries: 1
   gunSound: {fileID: 830753427}
   firePoint: {fileID: 1482865009}
   linePrefab: {fileID: 7961787803105704464, guid: 3f732f335dcf652429eaffef16b05867, type: 3}
@@ -19000,7 +19000,7 @@ PrefabInstance:
       objectReference: {fileID: 278234881}
     - target: {fileID: 504431858778884319, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1168042863143544391, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_IsActive
@@ -19018,6 +19018,10 @@ PrefabInstance:
       propertyPath: _centerEyeCamera
       value: 
       objectReference: {fileID: 278234881}
+    - target: {fileID: 2406684199385623305, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3842072158680932424, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_IsActive
       value: 0
